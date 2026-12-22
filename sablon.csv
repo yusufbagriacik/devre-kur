@@ -1,0 +1,17 @@
+#proje=Projemin adı
+#saat_hz=4
+Parça;Tip;Pin;Sinyal;Aşama;Not
+U1;74LS74;1;RESET';3;
+U1;;2;GND;;kullanılmayan D girişi
+U1;;3;CLK;;
+U1;;4;+5 V;;
+U1;;5;Q0;;
+U1;;6;Q0';;
+U2;74LS08;1;Q0;4;
+U2;;2;EN;;
+U2;;3;OUT;;
+RESET;buton;;RESET';2;basılınca 0 olur
+SAAT;saat;;CLK;2;dış saat kaynağı (ya da 555)
+EN;anahtar;;EN;2;
+LED_OUT;led+;;OUT;2;sinyal 1 iken yanar
+LED_Q;led;;Q0';2;sinyal 0 iken yanar
